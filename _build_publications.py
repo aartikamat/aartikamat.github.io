@@ -178,9 +178,9 @@ summary {{ cursor:pointer; color:var(--accent); font-size:15px; margin-top:6px; 
 <h2>Software</h2>
 {''.join(card(s, 'software') for s in SOFTWARE)}
 <h2>Open peer reviews</h2>
-<p>Public peer reviews with DOIs. A seventh public review (ResearchHub) and three reviews invited by journal editors are listed on the <a href="index.html">home page</a>.</p>
+<p>Public peer reviews with DOIs. A seventh public review (ResearchHub), four reviews invited by journal editors and the conference reviews are listed on the <a href="index.html">home page</a>.</p>
 {''.join(f'<div class="item"><div class="t">{html.escape(t)}</div><div class="l"><a href="https://doi.org/{d}">doi:{d}</a></div></div>' for t, d in REVIEWS)}
-<p class="sub">Last updated 28 October 2026.</p>
+<p class="sub">Last updated 23 November 2026.</p>
 </main></body></html>
 """
 open("publications.html", "w", encoding="utf-8").write(page)
