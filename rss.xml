@@ -5,7 +5,7 @@
     <link>https://aartikamat.github.io</link>
     <description>Working papers, preprints and datasets by Arati Uday Kamat.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 28 Oct 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
     <item>
       <title>Hour-Aware Adaptive Risk Management for Autonomous Memecoin Trading on Solana DEXs: Evidence, Theory, and Design Lessons from a 15-Day Deployment</title>
       <link>https://arxiv.org/abs/2606.08232</link>
@@ -40,6 +40,19 @@
       <description>Dataset (CC BY 4.0). The monetary penalties on banks that the Reserve Bank of India announced by press release from 2 January 2023 to 8 October 2026: 890 records, of which 885 are bank penalties on 699 banks, each coded for the control area that failed and for how it failed.</description>
       <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="false">10.5281/zenodo.23681035</guid>
+    </item>
+    <item>
+      <title>Your Blockchain Dataset Is Not the Market: Why On-Chain Studies Must Report Data Coverage</title>
+      <link>https://blockchain.ieee.org/technical-briefs/</link>
+      <description>IEEE Blockchain Technical Briefs (IEEE Blockchain Technical Community); technical brief reviewed by the editorial board. A methods brief on auditing the coverage of financial-market datasets and the outcome labels that data collectors write.</description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>RED-PUMP-2026 Missed-Graduations Check: 2,000 TIMEOUT-Labelled Tokens Checked against On-Chain Records</title>
+      <link>https://doi.org/10.5281/zenodo.24601097</link>
+      <description>Dataset (CC BY 4.0). Checks a random sample of 2,000 tokens that the RED-PUMP-2026 dataset labels TIMEOUT against pump.fun's own public on-chain records on Solana, to measure how many 24-hour graduations the data collector missed.</description>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">10.5281/zenodo.24601097</guid>
     </item>
   </channel>
 </rss>

@@ -37,6 +37,19 @@ PAPERS = [
          links=[("SSRN", "https://ssrn.com/abstract=7062579")]),
 ]
 
+ARTICLES = [
+    dict(key="kamat2026ieeebrief", title="Your Blockchain Dataset Is Not the Market: Why On-Chain Studies Must Report Data Coverage",
+         venue="IEEE Blockchain Technical Briefs (IEEE Blockchain Technical Community)", doi=None,
+         note="Technical brief reviewed by the editorial board, November 2026.",
+         links=[("IEEE Technical Briefs page", "https://blockchain.ieee.org/technical-briefs/")]),
+    dict(key="kamat2026bnctrades", title="The Trades Your Algorithm Rejects May Be the Most Important Data You Never Measure",
+         venue="Brave New Coin (Insights)", doi=None, note="Explanatory article, October 2026.",
+         links=[("Brave New Coin", "https://bravenewcoin.com/insights/the-trades-your-algorithm-rejects-may-be-the-most-important-data-you-never-measure")]),
+    dict(key="kamat2026bncaudit", title="What Auditing 832,941 Pump.fun Launches Taught Me About Memecoin ‘Success’",
+         venue="Brave New Coin (Insights)", doi=None, note="Explanatory article, October 2026.",
+         links=[("Brave New Coin", "https://bravenewcoin.com/insights/what-auditing-832941-pump-fun-launches-taught-me-about-memecoin-success")]),
+]
+
 DATASETS = [
     dict(key="kamat2026rbipenalties", title="RBI monetary penalties on banks, 2023-2026: a coded dataset", doi="10.5281/zenodo.23681035",
          links=[("Zenodo", "https://doi.org/10.5281/zenodo.23681035")]),
@@ -44,6 +57,8 @@ DATASETS = [
          links=[("Zenodo", "https://doi.org/10.5281/zenodo.23501675")]),
     dict(key="kamat2026redpumpdata", title="RED-PUMP-2026-v1: A public benchmark of 860,213 pump.fun token launches with collector-generated terminal labels (May–June 2026 regime)", doi="10.5281/zenodo.20633486",
          links=[("Zenodo", "https://doi.org/10.5281/zenodo.20633486"), ("Hugging Face", HF + "red-pump-2026"), ("Kaggle", KG + "red-pump-2026-pumpfun-token-launches")]),
+    dict(key="kamat2026missedgrad", title="RED-PUMP-2026 Missed-Graduations Check: 2,000 TIMEOUT-Labelled Tokens Checked against On-Chain Records", doi="10.5281/zenodo.24601097",
+         links=[("Zenodo", "https://doi.org/10.5281/zenodo.24601097")]),
     dict(key="kamat2026red2400data", title="RED-2400: A Public Benchmark of Algorithmically-Rejected Trading Events with Outcome Labels (dataset)", doi="10.5281/zenodo.19989074",
          links=[("Zenodo", "https://doi.org/10.5281/zenodo.19989074"), ("Hugging Face", HF + "RED-2400"), ("Kaggle", KG + "red-2400-data-rejected-trading-events-solana"),
                 ("IEEE DataPort", "https://doi.org/10.21227/c36z-hk34")]),
@@ -103,9 +118,6 @@ REVIEWS = [
     ("Qeios review of “CryptoPulse: Short-Term Cryptocurrency Forecasting with Dual-Prediction and Cross-Correlated Market Indicators”", "10.32388/MO17NR"),
     ("Qeios review of “Risk-Return Analysis of Select Crypto Currencies: During 2018-2022”", "10.32388/WBHI23"),
     ("Qeios review of “Unpacking the Complexities of Bitcoin Volatility: A Time Series Data with Long-term Memory or Long-range Dependence”", "10.32388/ZMMST8"),
-    ("PREreview of “Measuring CEX-DEX Extracted Value and Searcher Profitability: The Darkest of the MEV Dark Forest”", "10.5281/zenodo.21343453"),
-    ("PREreview of “RAmmStein: Regime Adaptation in Mean-reverting Markets with Stein Thresholds”", "10.5281/zenodo.21878877"),
-    ("PREreview of “Resisting Manipulative Bots in Meme Coin Copy Trading: A Multi-Agent Approach with Chain-of-Thought Reasoning”", "10.5281/zenodo.22679924"),
 ]
 
 
@@ -117,6 +129,8 @@ def bib(item, kind):
         lines.append("  howpublished = {Software},")
     elif kind == "prereg":
         lines.append("  howpublished = {Preregistration, Open Science Framework},")
+    elif kind == "article":
+        lines.append(f"  howpublished = {{{item['venue']}}},")
     if item.get("doi"):
         lines += [f"  doi = {{{item['doi']}}},", f"  url = {{https://doi.org/{item['doi']}}}"]
     else:
@@ -170,6 +184,8 @@ summary {{ cursor:pointer; color:var(--accent); font-size:15px; margin-top:6px; 
 <p>All datasets are released under CC BY 4.0. Please cite the DOI shown for each item; each "Cite" button gives a ready-to-paste BibTeX entry.</p>
 <h2>Working papers and data papers</h2>
 {''.join(card(p, 'paper') for p in PAPERS)}
+<h2>Articles</h2>
+{''.join(card(a, 'article') for a in ARTICLES)}
 <h2>Preregistrations</h2>
 <p>Study plans registered in advance on the Open Science Framework (OSF). Each registration is public, time-stamped and has a DOI.</p>
 {''.join(card(r, 'prereg') for r in PREREGS)}
@@ -178,10 +194,10 @@ summary {{ cursor:pointer; color:var(--accent); font-size:15px; margin-top:6px; 
 <h2>Software</h2>
 {''.join(card(s, 'software') for s in SOFTWARE)}
 <h2>Open peer reviews</h2>
-<p>Public peer reviews with DOIs. A seventh public review (ResearchHub), four reviews invited by journal editors and the conference reviews are listed on the <a href="index.html">home page</a>.</p>
+<p>Public peer reviews on Qeios, with DOIs. The five reviews invited by journal editors and the conference reviews are listed on the <a href="index.html">home page</a>.</p>
 {''.join(f'<div class="item"><div class="t">{html.escape(t)}</div><div class="l"><a href="https://doi.org/{d}">doi:{d}</a></div></div>' for t, d in REVIEWS)}
-<p class="sub">Last updated 23 November 2026.</p>
+<p class="sub">Last updated 15 December 2026.</p>
 </main></body></html>
 """
 open("publications.html", "w", encoding="utf-8").write(page)
-print("publications.html written:", len(PAPERS), "papers,", len(PREREGS), "preregistrations,", len(DATASETS), "datasets,", len(SOFTWARE), "software,", len(REVIEWS), "reviews")
+print("publications.html written:", len(PAPERS), "papers,", len(ARTICLES), "articles,", len(PREREGS), "preregistrations,", len(DATASETS), "datasets,", len(SOFTWARE), "software,", len(REVIEWS), "reviews")

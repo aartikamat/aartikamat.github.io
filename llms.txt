@@ -26,6 +26,16 @@ ORCID: https://orcid.org/0009-0000-4781-312X
 - [Do Two On-Chain Observation Pipelines See the Same Tokens? Cross-Pipeline Coverage on the Solana pump.fun Launchpad](https://arxiv.org/abs/2609.18975) · DOI: 10.5281/zenodo.21399918
   Compares the output mint sets of two separately configured observation pipelines and proposes reporting cross-collector overlap and collector coverage as a routine check.
 
+## Articles
+- [Your Blockchain Dataset Is Not the Market: Why On-Chain Studies Must Report Data Coverage](https://blockchain.ieee.org/technical-briefs/) · IEEE Blockchain Technical Briefs, November 2026
+  A methods brief, reviewed by the editorial board, on auditing the coverage of financial-market datasets and the outcome labels that data collectors write.
+
+- [The Trades Your Algorithm Rejects May Be the Most Important Data You Never Measure](https://bravenewcoin.com/insights/the-trades-your-algorithm-rejects-may-be-the-most-important-data-you-never-measure) · Brave New Coin, October 2026
+  An explanatory article on auditing an automated trading rule's rejections by following the rejected trades' later outcomes.
+
+- [What Auditing 832,941 Pump.fun Launches Taught Me About Memecoin 'Success'](https://bravenewcoin.com/insights/what-auditing-832941-pump-fun-launches-taught-me-about-memecoin-success) · Brave New Coin, October 2026
+  An explanatory article on a measurement audit of a public token-launch dataset: what the data measured, and what it did not.
+
 ## Banking datasets
 - [RBI monetary penalties on banks, 2023-2026: a coded dataset](https://doi.org/10.5281/zenodo.23681035) · DOI: 10.5281/zenodo.23681035 · CC BY 4.0
   The monetary penalties on banks that the Reserve Bank of India announced by press release from 2 January 2023 to 8 October 2026: 890 records, of which 885 are bank penalties on 699 banks, each coded for the control area that failed and for how it failed.
