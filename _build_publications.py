@@ -182,10 +182,10 @@ summary {{ cursor:pointer; color:var(--accent); font-size:15px; margin-top:6px; 
 <h1>Publications, datasets and software</h1>
 <div class="sub">Arati Uday Kamat · Independent Researcher · <a href="{ORCID}">ORCID 0009-0000-4781-312X</a> · <a href="https://scholar.google.com/citations?user=CWpdnloAAAAJ">Google Scholar</a> · <a href="https://github.com/aartikamat">GitHub</a> · <a href="https://huggingface.co/AratiKamat">Hugging Face</a> · <a href="https://www.kaggle.com/aratiudaykamat">Kaggle</a></div>
 <p>All datasets are released under CC BY 4.0. Please cite the DOI shown for each item; each "Cite" button gives a ready-to-paste BibTeX entry.</p>
-<h2>Working papers and data papers</h2>
-{''.join(card(p, 'paper') for p in PAPERS)}
 <h2>Articles</h2>
 {''.join(card(a, 'article') for a in ARTICLES)}
+<h2>Working papers and data papers</h2>
+{''.join(card(p, 'paper') for p in PAPERS)}
 <h2>Preregistrations</h2>
 <p>Study plans registered in advance on the Open Science Framework (OSF). Each registration is public, time-stamped and has a DOI.</p>
 {''.join(card(r, 'prereg') for r in PREREGS)}
