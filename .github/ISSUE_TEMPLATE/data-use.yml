@@ -1,0 +1,83 @@
+name: "I used this data or method"
+description: "Tell me where you used one of my datasets or methods (paper, thesis, course, project, product or article), so I can list it."
+title: "[Data use] "
+labels: ["data-use"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for using my work. A short note helps me list where it is used.
+
+        **This form creates a public GitHub issue.** Everything you type here, and your GitHub username, will be public. Please share only what you are happy to make public.
+
+        Each dataset's Zenodo page shows how to cite it in its Citation box.
+  - type: dropdown
+    id: dataset
+    attributes:
+      label: "Which dataset or method?"
+      description: "You can pick more than one."
+      multiple: true
+      options:
+        - "RBI monetary penalties on banks, 2023-2026"
+        - "OR1 operational-loss panel (banks, 2016-2025)"
+        - "RED-PUMP-2026-v1 (token launches with collector labels)"
+        - "RED-PUMP-2026 Missed-Graduations Check"
+        - "RED-2400 (rejected trading events with outcome labels)"
+        - "RED-REJECT-2026-v2 (96-day corpus of filter rejections)"
+        - "RED-COHORT-2026-v1 (early-buyer cohorts)"
+        - "REJECTION-ABLATION-2026-v1 (per-filter ablation)"
+        - "Post-Rejection Follow-up Sampling: Dataset"
+        - "Outcome-Classified Precision Auditing: Companion Dataset"
+        - "Hour-Aware Adaptive Risk Management: Companion Dataset"
+        - "Cross-Pipeline Coverage: Reproducibility Package"
+        - "RED-ORACLE-2026 (oracle prices and publication lags)"
+        - "RED-ARB-2026 (exchange quotes against reference prices)"
+        - "RED-LIQ-2026 (lending liquidations and utilization)"
+        - "RED-BASIS-2026 (spot-perpetual basis and funding)"
+        - "RED-BRIDGE-2026 (cross-chain messages)"
+        - "Paper or method: Post-Rejection Follow-up Sampling (PRFS)"
+        - "Paper or method: Outcome-Classified Precision Auditing"
+        - "Paper or method: Hour-Aware Adaptive Risk Management"
+        - "Another of my datasets, papers or methods (name it below)"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: "Where did you use it?"
+      description: "You can pick more than one."
+      multiple: true
+      options:
+        - "Research paper or preprint"
+        - "Thesis or dissertation"
+        - "Course, class or teaching material"
+        - "Software project or open-source tool"
+        - "Product or company work"
+        - "Risk, audit, compliance or supervisory work"
+        - "News, blog or newsletter article"
+        - "Other"
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: "Link or DOI (if public)"
+      placeholder: "https://doi.org/... or https://..."
+  - type: textarea
+    id: how
+    attributes:
+      label: "How did you use it? (a sentence or two)"
+    validations:
+      required: true
+  - type: input
+    id: who
+    attributes:
+      label: "Your name or organisation (optional)"
+      description: "This will be public."
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: "Listing"
+      options:
+        - label: "I agree that this public note may be listed as a use of the dataset or method."
+          required: false
