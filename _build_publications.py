@@ -41,7 +41,7 @@ ARTICLES = [
     dict(key="kamat2026ieeebrief", title="Your Blockchain Dataset Is Not the Market: Why On-Chain Studies Must Report Data Coverage",
          venue="IEEE Blockchain Technical Briefs (IEEE Blockchain Technical Community)", doi=None,
          note="Technical brief reviewed by the editorial board, November 2026.",
-         links=[("IEEE Technical Briefs page", "https://blockchain.ieee.org/technical-briefs/")]),
+         links=[("IEEE Technical Briefs page", "https://blockchain.ieee.org/technical-briefs/"), ("Brief (PDF)", "https://blockchain.ieee.org/wp-content/uploads/2026/11/IEEE_Technical_Brief-2.pdf")]),
     dict(key="kamat2026bnctrades", title="The Trades Your Algorithm Rejects May Be the Most Important Data You Never Measure",
          venue="Brave New Coin (Insights)", doi=None, note="Explanatory article, October 2026.",
          links=[("Brave New Coin", "https://bravenewcoin.com/insights/the-trades-your-algorithm-rejects-may-be-the-most-important-data-you-never-measure")]),

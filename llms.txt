@@ -4,6 +4,17 @@
 Landing: https://aartikamat.github.io
 ORCID: https://orcid.org/0009-0000-4781-312X
 
+## Articles
+- [Your Blockchain Dataset Is Not the Market: Why On-Chain Studies Must Report Data Coverage](https://blockchain.ieee.org/wp-content/uploads/2026/11/IEEE_Technical_Brief-2.pdf) · IEEE Blockchain Technical Briefs, November 2026 · listed at https://blockchain.ieee.org/technical-briefs/
+  A methods brief, reviewed by the editorial board, on auditing the coverage of financial-market datasets and the outcome labels that data collectors write.
+  How to cite: Kamat, Arati Uday (2026). Your Blockchain Dataset Is Not the Market: Why On-Chain Studies Must Report Data Coverage. IEEE Blockchain Technical Briefs (IEEE Blockchain Technical Community), November 2026. https://blockchain.ieee.org/technical-briefs/
+
+- [The Trades Your Algorithm Rejects May Be the Most Important Data You Never Measure](https://bravenewcoin.com/insights/the-trades-your-algorithm-rejects-may-be-the-most-important-data-you-never-measure) · Brave New Coin, October 2026
+  An explanatory article on auditing an automated trading rule's rejections by following the rejected trades' later outcomes.
+
+- [What Auditing 832,941 Pump.fun Launches Taught Me About Memecoin 'Success'](https://bravenewcoin.com/insights/what-auditing-832941-pump-fun-launches-taught-me-about-memecoin-success) · Brave New Coin, October 2026
+  An explanatory article on a measurement audit of a public token-launch dataset: what the data measured, and what it did not.
+
 ## Papers
 - [Hour-Aware Adaptive Risk Management for Autonomous Memecoin Trading on Solana DEXs: Evidence, Theory, and Design Lessons from a 15-Day Deployment](https://arxiv.org/abs/2606.08232)
   A 15-day paper-traded deployment of an autonomous memecoin trading system (190 trades). The hour-of-day pattern is directional and not confirmatory, and removing the top three trades makes the cumulative return unprofitable. The contribution is measurement infrastructure and three design lessons.
@@ -36,16 +47,6 @@ ORCID: https://orcid.org/0009-0000-4781-312X
   How to cite the paper: Kamat, Arati Uday (2026). Do Two On-Chain Observation Pipelines See the Same Tokens? Cross-Pipeline Coverage on the Solana pump.fun Launchpad. arXiv:2609.18975. https://doi.org/10.48550/arXiv.2609.18975
   How to cite the dataset (CC BY 4.0: credit is required when you share or adapt this data): Kamat, Arati Uday (2026). Cross-Pipeline Coverage on the Solana pump.fun Launchpad: Reproducibility Package [Data set]. Zenodo. https://doi.org/10.5281/zenodo.21399918
 
-## Articles
-- [Your Blockchain Dataset Is Not the Market: Why On-Chain Studies Must Report Data Coverage](https://blockchain.ieee.org/technical-briefs/) · IEEE Blockchain Technical Briefs, November 2026
-  A methods brief, reviewed by the editorial board, on auditing the coverage of financial-market datasets and the outcome labels that data collectors write.
-
-- [The Trades Your Algorithm Rejects May Be the Most Important Data You Never Measure](https://bravenewcoin.com/insights/the-trades-your-algorithm-rejects-may-be-the-most-important-data-you-never-measure) · Brave New Coin, October 2026
-  An explanatory article on auditing an automated trading rule's rejections by following the rejected trades' later outcomes.
-
-- [What Auditing 832,941 Pump.fun Launches Taught Me About Memecoin 'Success'](https://bravenewcoin.com/insights/what-auditing-832941-pump-fun-launches-taught-me-about-memecoin-success) · Brave New Coin, October 2026
-  An explanatory article on a measurement audit of a public token-launch dataset: what the data measured, and what it did not.
-
 ## Banking datasets
 - [RBI monetary penalties on banks, 2023-2026: a coded dataset](https://doi.org/10.5281/zenodo.23681035) · DOI: 10.5281/zenodo.23681035 · CC BY 4.0
   The monetary penalties on banks that the Reserve Bank of India announced by press release from 2 January 2023 to 16 December 2026: 897 records, of which 888 are bank penalties on 699 banks, each coded for the control area that failed and for how it failed.
@@ -54,3 +55,16 @@ ORCID: https://orcid.org/0009-0000-4781-312X
 - [OR1 operational-loss panel: banks' operational-risk losses from Basel Pillar 3 OR1 tables, 2016-2025](https://doi.org/10.5281/zenodo.23501675) · DOI: 10.5281/zenodo.23501675 · CC BY 4.0
   Operational-risk losses of 39 banks as printed in their Basel Pillar 3 OR1 tables, 2016-2025, with the source page and file fingerprint for every value.
   How to cite (CC BY 4.0: credit is required when you share or adapt this data): Kamat, Arati Uday (2026). OR1 operational-loss panel: banks' operational-risk losses from Basel Pillar 3 OR1 tables, 2016-2025 [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23501675
+
+## Media mentions
+News and industry pages that use my work and name me or cite my paper.
+- The Bit Journal, 15 November 2026: [Pump.fun investment: 2026 risks and key facts](https://thebitjournal.com/pump-fun-investment-check/) (German edition: [Pump.fun Investment: Der klare Risiko-Check](https://thebitjournal.com/de/pump-fun-investment-risiken-fakten/))
+  Uses the finding of my Pump.fun launch study in a risk explainer for investors and names me; it quotes an earlier figure, since updated.
+- CoinPaprika, 19 October 2026: [How Crypto Launchpads Work: Bonding Curves, Graduation and the 2026 Landscape](https://coinpaprika.com/education/crypto-launchpads-work) and [What Does Token Graduation Mean? The Numbers Behind Launchpad Success Rates](https://coinpaprika.com/education/token-graduation-mean-numbers)
+  Both guides use the finding of my label-audit paper on what a data collector's labels do and do not show, and cite the paper by title (arXiv 2607.02823 v4); the second also gives the earlier figure next to the update.
+- Brave New Coin, 13, 14 and 15 August 2026: three market articles ([13 August](https://bravenewcoin.com/insights/are-meme-coins-actually-back-solanas-on-chain-data-says-something-is-stirring), [14 August](https://bravenewcoin.com/insights/from-bonk-to-ansem-how-solana-reinvented-the-meme-coin), [15 August](https://bravenewcoin.com/insights/pump-fun-2-0-the-meme-coin-casino-refuses-to-die))
+  Use figures from my Pump.fun launch study and credit my paper as the data source, with links (credit added in October 2026 at my request); they quote earlier figures, since updated.
+- KuCoin blog, 22 July 2026: [Pump.fun BOOST Mode Explained: How Buybacks and Burns Target Dead Liquidity](https://www.kucoin.com/blog/pump-fun-boost-mode-explained) (also in 17 other languages)
+  Uses the finding of my Pump.fun launch study, names me and links my paper (name added in October 2026 at my request); it quotes an earlier figure, since updated.
+- IDGR (in German), 21 July 2026: [Pump.fun (PUMP) — Master-Dossier: Substanz, Risiken, Deutschland-Sicht](https://www.idgr.de/coins/pump-fun.html)
+  Uses the finding of my Pump.fun launch study and cites my paper as a formal reference, with a link (arXiv 2607.02823); it quotes an earlier figure, since updated.
