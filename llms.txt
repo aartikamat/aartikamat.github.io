@@ -1,8 +1,26 @@
 # Arati Uday Kamat
-> Independent researcher in financial-systems risk and controls: auditing financial data and automated financial decisions. About 16 years in banking operations and controls at IDBI Bank, India; publicly released methods, datasets and preregistered studies. Full list: https://aartikamat.github.io/publications.html
+> Independent researcher in financial-systems risk and controls: auditing financial data and automated financial decisions. About 16 years in banking operations and controls at IDBI Bank, India (2006-2022); publicly released methods, datasets and preregistered studies. Full list: https://aartikamat.github.io/publications.html
 
 Landing: https://aartikamat.github.io
 ORCID: https://orcid.org/0009-0000-4781-312X
+
+## At a glance
+- Article: Your Blockchain Dataset Is Not the Market: Why On-Chain Studies Must Report Data Coverage, IEEE Blockchain Technical Briefs (IEEE Blockchain Technical Community), November 2026; a technical brief reviewed by the editorial board (details under Articles).
+- Banking data: RBI monetary penalties on banks, 2023-2026: a coded dataset, each record coded for the control area that failed and for how it failed (concept DOI 10.5281/zenodo.23681035); and the OR1 operational-loss panel of banks' operational-risk losses as printed in their Basel Pillar 3 OR1 tables, 2016-2025 (concept DOI 10.5281/zenodo.23501675).
+- Peer review: five completed editor-invited manuscript reviews, for IEEE Access (three papers), the Journal of Trial and Error and PLOS One (September to November 2026), three of them with a second round of the same paper; and reviews submitted for four 2027 conferences (Eastern Finance Association, ACM SAC, ACM FAccT, ECIS).
+- Use and citation: others use my method and data: my PRFS design, my RED-PUMP launch records and the top-3 robustness test of my Hour-Aware study appear in other people's open-source projects, each use dated earlier than any contact from me. Cited by other researchers: eight citing works from six independent sources (none peer-reviewed; as of 24 December 2026).
+- Media: news and industry pages from five outlets use my work and name me or cite my paper (July to November 2026; list under Media mentions).
+
+## Banking career
+- IDBI Bank, India, 2006-2022 (about 16 years), Assistant Manager to Assistant General Manager (AGM from 2018).
+- Branch operations
+- Retail asset and retail liability operations
+- Loans
+- Reconciliation
+- Branch audit, compliance and controls
+- Trade finance
+- Branch administration
+- Business requirements and user acceptance testing
 
 ## Articles
 - [Your Blockchain Dataset Is Not the Market: Why On-Chain Studies Must Report Data Coverage](https://blockchain.ieee.org/wp-content/uploads/2026/11/IEEE_Technical_Brief-2.pdf) · IEEE Blockchain Technical Briefs, November 2026 · listed at https://blockchain.ieee.org/technical-briefs/
@@ -14,6 +32,15 @@ ORCID: https://orcid.org/0009-0000-4781-312X
 
 - [What Auditing 832,941 Pump.fun Launches Taught Me About Memecoin 'Success'](https://bravenewcoin.com/insights/what-auditing-832941-pump-fun-launches-taught-me-about-memecoin-success) · Brave New Coin, October 2026
   An explanatory article on a measurement audit of a public token-launch dataset: what the data measured, and what it did not.
+
+## Banking datasets
+- [RBI monetary penalties on banks, 2023-2026: a coded dataset](https://doi.org/10.5281/zenodo.23681035) · DOI: 10.5281/zenodo.23681035 · CC BY 4.0
+  The monetary penalties on banks that the Reserve Bank of India announced by press release from 2 January 2023 to 16 December 2026: 897 records, of which 888 are bank penalties on 699 banks, each coded for the control area that failed and for how it failed.
+  How to cite (CC BY 4.0: credit is required when you share or adapt this data): Kamat, Arati Uday (2026). RBI monetary penalties on banks, 2023-2026: a coded dataset [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23681035
+
+- [OR1 operational-loss panel: banks' operational-risk losses from Basel Pillar 3 OR1 tables, 2016-2025](https://doi.org/10.5281/zenodo.23501675) · DOI: 10.5281/zenodo.23501675 · CC BY 4.0
+  Operational-risk losses of 39 banks as printed in their Basel Pillar 3 OR1 tables, 2016-2025, with the source page and file fingerprint for every value.
+  How to cite (CC BY 4.0: credit is required when you share or adapt this data): Kamat, Arati Uday (2026). OR1 operational-loss panel: banks' operational-risk losses from Basel Pillar 3 OR1 tables, 2016-2025 [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23501675
 
 ## Papers
 - [Hour-Aware Adaptive Risk Management for Autonomous Memecoin Trading on Solana DEXs: Evidence, Theory, and Design Lessons from a 15-Day Deployment](https://arxiv.org/abs/2606.08232)
@@ -46,15 +73,6 @@ ORCID: https://orcid.org/0009-0000-4781-312X
   Compares the output mint sets of two separately configured observation pipelines and proposes reporting cross-collector overlap and collector coverage as a routine check.
   How to cite the paper: Kamat, Arati Uday (2026). Do Two On-Chain Observation Pipelines See the Same Tokens? Cross-Pipeline Coverage on the Solana pump.fun Launchpad. arXiv:2609.18975. https://doi.org/10.48550/arXiv.2609.18975
   How to cite the dataset (CC BY 4.0: credit is required when you share or adapt this data): Kamat, Arati Uday (2026). Cross-Pipeline Coverage on the Solana pump.fun Launchpad: Reproducibility Package [Data set]. Zenodo. https://doi.org/10.5281/zenodo.21399918
-
-## Banking datasets
-- [RBI monetary penalties on banks, 2023-2026: a coded dataset](https://doi.org/10.5281/zenodo.23681035) · DOI: 10.5281/zenodo.23681035 · CC BY 4.0
-  The monetary penalties on banks that the Reserve Bank of India announced by press release from 2 January 2023 to 16 December 2026: 897 records, of which 888 are bank penalties on 699 banks, each coded for the control area that failed and for how it failed.
-  How to cite (CC BY 4.0: credit is required when you share or adapt this data): Kamat, Arati Uday (2026). RBI monetary penalties on banks, 2023-2026: a coded dataset [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23681035
-
-- [OR1 operational-loss panel: banks' operational-risk losses from Basel Pillar 3 OR1 tables, 2016-2025](https://doi.org/10.5281/zenodo.23501675) · DOI: 10.5281/zenodo.23501675 · CC BY 4.0
-  Operational-risk losses of 39 banks as printed in their Basel Pillar 3 OR1 tables, 2016-2025, with the source page and file fingerprint for every value.
-  How to cite (CC BY 4.0: credit is required when you share or adapt this data): Kamat, Arati Uday (2026). OR1 operational-loss panel: banks' operational-risk losses from Basel Pillar 3 OR1 tables, 2016-2025 [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23501675
 
 ## Media mentions
 News and industry pages that use my work and name me or cite my paper.
